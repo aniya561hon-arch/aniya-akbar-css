@@ -1,0 +1,44 @@
+body{
+    background-color: lightseagreen;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    box-shadow: 40px;
+    cursor: pointer;
+}
+.container{
+    gap: 15px;
+    box-shadow: 0 14px 20px rgba(0,0,0,0.25);
+    cursor: pointer;
+}
+h1{
+    color:black;
+    font-size: 30px;
+    display: flex;
+    justify-self: center;
+    padding-top: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+img{
+    box-shadow: 40px;
+}
+p{
+    color: black;
+    font-size: 20px;
+    padding-top: 30px;
+}
+h2{
+    color: black;
+    font-size: 30px;
+   padding-top: 30px;
+}
+button{
+    color: black;
+    background-color: darkgray;
+    font-size: 30px;
+    border-radius: 50px;
+    box-shadow: 40px;
+    display: flex;
+    justify-content: center;
+}
